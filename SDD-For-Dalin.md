@@ -117,5 +117,5 @@ This is an application that is heavily based on interactions (both user and admi
 * Inventory Management System for seller
 
 
-![Request flow with middleware](https://raw.githubusercontent.com/dali0023/dalin/f2f65b649eed5cfc23d9874d0c2ef5a1d11ab3e1/public/design/dalin-er.svg =100x20)
+![Request flow with middleware](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg)
 
