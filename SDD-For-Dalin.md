@@ -116,12 +116,88 @@ This is an application that is heavily based on interactions (both user and admi
 * Complaint system
 * Inventory Management System for seller
 
+### Major Use Cases
+#### User Authentication System
+[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_user_authentication_system.svg) ]
 
+#### Product Management System
+[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_product_management_system.svg) ]
+
+#### Cart Management System
+[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_cart_management_system.svg) ]
+
+#### Order Management System
+[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_order_management_system.svg) ]
+
+
+
+
+
+
+
+### Design Considerations
+The major design considerations for this service are:
+
+* Easily customizable
+* Deployable with minimal configuration
+* Modular and decoupled in nature
+* Keeping the implementation of front-end independent
+* Serving information with minimal latency
+* Keep personally identifiable information of customer secure
+
+### Architectural Design
+We will be following MVC architectural design pattern to implement this application. MVC stands for Model-View-Controller. This would make the implementation and modification of the application easier. This would also be congruent to our primary goal to design and create a e-commerce platform that can be easily deployable and customizable for different scenario.
+
+In addition, this application will be primarily divided into two sections: backend and frontend. The backend will be responsible for most of the logic, persisting data, and serving the data. The frontend will be completely segregated from the back and will handle the user interface (UI) of the application. The UI will depend primarily on the requirements of the vendor and can have customizable implementation for cross platform devices. This means that the UI could be only web-based, mobile-based, or both. To achieve this, we will implement the backend as a web service rather than a web application. Moreover, as RESTful is currently the defacto standard for web services, the backend will be a RESTful Web Service giving access to some states and functionality.
+
+In essence, the backend will primarily dictate the Model and Controller portion of the design and serve the data that can be used for the View part. On the other hand, the frontend will handle how the data is rendered to make the UI, the View part.
+
+### System Design
+
+
+### Database Design
 [ ![](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg) ](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg)
 
+### Security Design
+Since this project will be a RESTful Web Service, we will need to adhere to the requirements of the REST. For this we will follow the guidelines suggested by [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html). Among all the considerations, the main ones regarding the security are:
 
+### Authentication and Authorization
+The authentication and authorization of users would be done through Token-based authentication. This is perfectly aligns with the application design that we are considering; the frontend and backend would be decoupled with the frontend could be implemented for web and/or mobile. For this reason, Session-based authentication would not be suitable. Then we would implement the Tokens using JWT because that is currently the defacto standard for RESTful services. Now, we would encrypt our token using signatures as signatures would cover a wider range of services and scope compared to MACs (Message Authentication Code) [RFC7515](https://tools.ietf.org/html/rfc7515#section-10.5). Other security measurements offered by OWASP would also be considered.
 
+### Password Management Policy
+The service will enforce strict password management policy following Memorized Secrets section of [NIST SP 800-63B](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf). This would include:
 
+* Minimum password length of 8 characters
+* Maximum password lenght of 128 characters
+* Password should contain combination of lowercase, uppercase, number, and special character
+* Password can contain any Unicode characters
+* Advised to change at least every 6 months
+* Three wrong attemps with exponentially lock the account
+* Last 10 passwords cannot be repeated
 
+### Additional Identity Management Features
+The service will offer some additional security features that the customer will be able to choose and pick based on their need and convenience:
 
+* Password reset for forgotten password
+* Manually change password
+* Manually set a password, if it was not set at the time of account creation
+* Activate account by verifying their email address
+* Add mobile phone number to recover account
+* Enable Multi-Factor Authentication
+* Enable security questions to recover account
+* Enable Single Sign-On (SSO) using OpenID
 
+### Data at Rest
+Data at rest would be primarily kept in RDBMS without being being encrypted. However, password and other sensitive data, including PII, are an exception to this rule.
+
+### Data in Transit
+The service will transport data only over HTTPS to make it secure.
+
+### Logging and Monitoring
+The application will also include event logging and monitoring to make a security responsive application. However, the details of this will be updated as the application progresses further.
+
+### Release Plan
+This section is still empty
+
+### References
+Shirvani, M. (2011). Software architectural considerations for the development of secure software systems. 7th International Conference on Networked Computing, 84–88.
