@@ -31,13 +31,13 @@ Table of Contents:
 * [References]()
 * [Appendices]()
 
-Introduction
+### Introduction
 The Software Design Document (SDD) for any application is expected to provide detailed information about the application in focus.
 
-Purpose:
+### Purpose:
 The purpose of this document remains in line with that common purpose. This document is expected to provide it's readers a detailed view of the specific problems that the application is looking to solve, high-level view of the architectural design, system design, data design, security aspect and most important the use cases that the application is willing to address.
 
-Scope
+### Scope
 This document will provide a reference point for designing the actual software. This document will work as a proof of concept and would to demonstrate the operational feasibility of the project. This document should not be used as the alternative for financial feasibility analysis rather can lay the foundation for that.
 
 The scope of the application would be for a single vendor but should facilitate different types of product categories. The target customer of the application is scoped by the will of the vendor and would facilitate only the customers who are willing to buy products online.
@@ -58,7 +58,7 @@ REST | Representational State Transfer. Software architecture standard to help i
 ### Contributor
 The following person(s) are(is) the contributor(s) for this document:
 
-Md. Hussainul Islam Sajib: [m.hussainul.islam@gmail.com](mailto:m.hussainul.islam@gmail.com)
+Md. Hussainul Islam Sajib: [dali0023@algonquinlive.com](mailto:dali0023@algonquinlive.com)
 Mrs Tanzina Akter: [tanzina3615@gmail.com](mailto:tanzina3615@gmail.com)
 
 
