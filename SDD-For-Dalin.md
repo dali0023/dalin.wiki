@@ -58,7 +58,7 @@ REST | Representational State Transfer. Software architecture standard to help i
 ### Contributor
 The following person(s) are(is) the contributor(s) for this document:
 
-Md. Hussainul Islam Sajib: [dali0023@algonquinlive.com](mailto:dali0023@algonquinlive.com)
+Md. Hussainul Islam Sajib: [dali0023@algonquinlive.com](mailto:dali0023@algonquinlive.com).
 
 Mrs Tanzina Akter: [tanzina3615@gmail.com](mailto:tanzina3615@gmail.com)
 
