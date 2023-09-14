@@ -118,21 +118,19 @@ This is an application that is heavily based on interactions (both user and admi
 
 ### Major Use Cases
 #### User Authentication System
-[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_user_authentication_system.svg) ]
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_user_authentication_system.svg)
 
 #### Product Management System
-[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_product_management_system.svg) ]
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_product_management_system.svg)
 
 #### Cart Management System
-[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_cart_management_system.svg) ]
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_cart_management_system.svg)
 
 #### Order Management System
-[ ![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_order_management_system.svg) ]
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_order_management_system.svg)
 
-
-
-
-
+### Domain Class Diagram
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/domain_class_diagram.svg)
 
 
 ### Design Considerations
@@ -153,7 +151,7 @@ In addition, this application will be primarily divided into two sections: backe
 In essence, the backend will primarily dictate the Model and Controller portion of the design and serve the data that can be used for the View part. On the other hand, the frontend will handle how the data is rendered to make the UI, the View part.
 
 ### System Design
-
+![](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/system_design.svg)
 
 ### Database Design
 [ ![](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg) ](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg)
