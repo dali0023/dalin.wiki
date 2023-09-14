@@ -62,7 +62,20 @@ Md. Hussainul Islam Sajib: [dali0023@algonquinlive.com](mailto:dali0023@algonqui
 
 Mrs Tanzina Akter: [tanzina3615@gmail.com](mailto:tanzina3615@gmail.com).
 
+### Document Overview
+This document is divided into several sections. The second section talks about the application itself, like the problem it is trying to address, the basic concept of the app, scopes, and limitations of the app. Then section three enlists the specific requirements that the app need to meet to become a Minimum Viable Product (MVP). The fourth second discusses the uses cases of the application. The fifth section talks about the design cosiderations for the app. That is how the application will work. The sixth section discusses the architectural stack of this project. The seventh section will talk about the system design. The eighth section contains the data design for this app. The ninth section discusses about the security aspect or design of the project. The last two sections discusses the release plan and reference.
 
+### Application Overview
+The application would be a modular and decoupled e-commerce platform that is easily replicable and easily deployable. There are numerous e-commerce platforms ou there. However, the main purpose of building this was to create a structure that can be easily used by small to medium business owners to build and deploy their own e-commerce website. For this reason, the application has to be dynamic, abstracted, modular, and decoupled. On top of that, it should be built in such a way that it can be deployed with least amount of configurations.
+
+The main purpose of this application would be to facilitate both buying and selling of unknown types of products, because we are trying to build a generic system of e-commerce. Although this application is expected to serve only one vendor, it should make the management of the product lines effortless. The vendor should also be able to sell different types of products using the same platform.
+
+From the buyer's point-of-view, this application should be as effortless as possible. The buyers should be able to purchase something with minimum number of interactions. However, convenience should not compromise the security. The application should take the privacy and confidentiality of the customer as one of its top priorities.
+
+Specific application requirements and major use cases would be discussed later in the document. However, any specific situation may evolve over time and development team may consider adding some feature or reconsider implimenting already mentioned features.
+
+### Specific Requirements
+This is an application that is heavily based on interactions (both user and admin) and data. So, the application is expected to do something in a certain way. Also, this is expected to have some features to cater the requirements of the both parties. In our analysis of the requirements, would then segregate the requirements of seller/admin and user/customers.
 
 
 
