@@ -1,1 +1,0 @@
-The purpose of this document remains in line with that common purpose. This document is expected to prodive it's readers a detiled view of the specific problems that the application is looking to solve, high-level view of the architectural design, system design, data design, security aspect and most importanty 
