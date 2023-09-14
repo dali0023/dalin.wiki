@@ -1,6 +1,6 @@
 Table of Contents:
 * [Introduction]()
-    - [Purpose]()
+    -[Purpose]()
        * [Scope]()
        * [Terminologies]()
        * [Contributor]()
