@@ -77,7 +77,44 @@ Specific application requirements and major use cases would be discussed later i
 ### Specific Requirements
 This is an application that is heavily based on interactions (both user and admin) and data. So, the application is expected to do something in a certain way. Also, this is expected to have some features to cater the requirements of the both parties. In our analysis of the requirements, would then segregate the requirements of seller/admin and user/customers.
 
+### Requirements of Seller/Admin
+* Add new information
+* Modify existing information
+* Delete existing information
+* Query information
+* Dashboard with analysis
+* Run additional queries/analysis
+* Dashboard for sales analysis
+* Send emails to customers
 
+### Requirements of Buyer/User
+* Register a new account with email address
+* Register a new account with social accounts
+* Login to the account
+* Reset Password
+* Change personal information
+* Delete account
+* Suspend account
+* View all products
+* View products based on a category
+* View a specific product
+* Search for a product
+* Add a product to cart
+* Remove a product from the cart
+* View and modify the cart
+* Make payments for the products
+* Check the order
+* Cancel an order
+* Track an order
+
+### Advanced Requirements
+* Parties should be able to send messages
+* Email subscription system
+* Auto email sending
+* Chatbot
+* Product reporting system
+* Complaint system
+* Inventory Management System for seller
 
 
 
