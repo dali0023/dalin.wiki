@@ -122,8 +122,6 @@ This is an application that is heavily based on interactions (both user and admi
 
 
 
-<img src="https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg" width="5000" height="2000">
-
 
 
 
