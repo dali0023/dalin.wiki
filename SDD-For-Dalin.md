@@ -119,3 +119,11 @@ This is an application that is heavily based on interactions (both user and admi
 
 [ ![](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg) ](https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg)
 
+
+
+
+<img src="https://github.com/dali0023/dalin/blob/main/public/design/dalin%20er_design.jpg" width="100" height="100">
+
+
+
+
